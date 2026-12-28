@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="44" viewBox="0 0 260 44">
+  <title>Unduh untuk macOS (DMG)</title>
+  <rect width="260" height="44" rx="9" fill="#0969da"/>
+  <path d="M24 12v13m-6-6 6 6 6-6M15 26v5h18v-5" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+  <text x="45" y="27" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#fff">Unduh untuk macOS</text>
+  <path d="M207 11v22" stroke="#fff" stroke-opacity=".45"/>
+  <text x="219" y="26.5" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#fff">DMG</text>
+</svg>
